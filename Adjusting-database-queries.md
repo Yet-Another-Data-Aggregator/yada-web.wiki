@@ -1,1 +1,0 @@
-info for adjusting database queries

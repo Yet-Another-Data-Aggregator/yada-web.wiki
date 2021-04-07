@@ -24,6 +24,8 @@
 
 # Onboarding
 
+![Onboard page](images/onboard_page.png)
+
 ## Requesting an account
 
 ## Contacting administrators

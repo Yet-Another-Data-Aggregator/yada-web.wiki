@@ -1,8 +1,10 @@
-# Intro
+# Introduction
+
+This page details how to use the YADA web application, assuming you've already completed the steps described in [Installing](Installing.md) and [Deploying](Deploying.md).
 
 # Table of Contents
 
-- [Intro](#intro)
+- [Introduction](#introduction)
 - [Table of Contents](#table-of-contents)
 - [Onboarding](#onboarding)
   - [Requesting an account](#requesting-an-account)
@@ -46,11 +48,7 @@ Here, you provide your message for the administrators and the email address at w
 
 ## Requesting password reset
 
-If you have forgotten your password and need the administrators to reset it, click on the "Request Password Reset" link below the "Sign In" button. You will be directed to the page below.
-
-**NEED IMAGE**
-
-**Need description based on image**
+If you have forgotten your password and need the administrators to reset it, click on the "Request Password Reset" link below the "Sign In" button. This will send a password reset email to the address you've typed into the "email" field of the Sign In form.
 
 # Dashboard
 

@@ -58,11 +58,21 @@ The Dashboard page provides a high-level overview of all sites configured under 
 
 Each card is a site, the title of which can be seen in the top left of each card. These cards are sorted based on fault recency, meaning the site with the most recent fault appears first in the list. The list can be filtered with the search bar underneath "Site Overview".
 
+```
+NOTE: the sites currently do not sort by most recent fault on Firefox.
+```
+
 Each site card displays the site name, in addition to the total number of units (i.e. HVAC systems) and total number of loggers (i.e. Raspberry Pis) configured under the site. Furthermore, a site card displays the total number of faults that the site has experienced over its lifetime; this is not necessarily indicative of the current state of the site, however.
 
 If you would like to look at the data for a specific site, click the "View Details" button on its site card. You can also view the same information by clicking on the "Sites" tab on the open navbar on the left side of the page and selecting the site name from the secondary navbar which appears on the left. Either method will take you to the [Sites page](#sites) page associated with your selected site.
 
 # Sites
+
+The Sites page allows you to interact with the equipment, faults, and configuration options for each site configured under your YADA instance. 
+
+![Sites page](images/sites_page.png)
+
+The 
 
 ## Equipment
 

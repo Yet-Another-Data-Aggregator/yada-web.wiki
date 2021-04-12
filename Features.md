@@ -18,9 +18,9 @@ This page details how to use the YADA web application, assuming you've already c
   - [Faults](#faults)
   - [Config](#config)
 - [Channel Templates](#channel-templates)
-- [User Management](#user-management)
   - [Adding a template](#adding-a-template)
   - [Adding a channel](#adding-a-channel)
+- [User Management](#user-management)
 - [Settings](#settings)
   - [Changing your password](#changing-your-password)
 
@@ -112,9 +112,15 @@ It also provides notification toggles for each piece of equipment configured und
 
 # Channel Templates
 
-One of the most powerful features of YADA is its ability to define custom channel templates. On the **Channel Templates** page, you can create new channel template by clicking the + icon in the static navbar on the left of the page. You can name the template in the provided text field.
+One of the most powerful features of YADA is its ability to define custom channel templates. 
+
+## Adding a template
+
+On the **Channel Templates** page, you can create new channel template by clicking the + icon in the static navbar on the left of the page. You can name the template in the provided text field.
 
 ![Channel templates page](images/channel_templates.png)
+
+## Adding a channel
 
 You can add channels to your template by clicking the + icon in the upper right hand corner. Doing so allows you to upload a new script or reuse an existing one from the database.
 
@@ -126,10 +132,30 @@ Once a script has been added, you can define the values the script returns, as b
 
 # User Management
 
-## Adding a template
+The **User Management** page allows you to configure the accounts configured in your YADA instance. Here, you can change the phone number and privilege level of each account in your domain. You can also delete accounts as necessary.
 
-## Adding a channel
+```
+NOTE: you can only access this page as an adminstrator!
+```
+
+![User Management page](images/user_management.png)
+
+The privilege levels are defined as follows:
+
+- **Admin** has access to every configuration option YADA provides
+- **Power** can edit templates, sites, and equipment, but cannot manage users
+- **User** has read-only access to templates, sites, and equipment
 
 # Settings
 
+The **Settings** page allows you to configure all settings that affect your user account, including notifications, contact information, and password.
+
+![Settings page](images/user_settings_1.png)
+
 ## Changing your password
+
+Changing your password is as simple as entering your current password, your new password, and confirming your new password.
+
+![Changing password](images/user_settings_2.png)
+
+If you've forgotten your password or think your account has been compromised, refer instead to the instructions under [Requesting password reset](#requesting-password-reset).

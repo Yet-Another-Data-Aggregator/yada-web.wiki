@@ -72,7 +72,11 @@ The **Sites** page allows you to interact with the equipment, faults, and config
 
 ![Sites page](images/sites_page.png)
 
-The static navbar on the left hand side enumerates all sites you have configured under your YADA instance. To add a new site, click the + icon to the right of the **Sites** title. This will populate the list of sites with a new site named, aptly, "new site". Clicking this site and navigating to the **Config** tab will allow you to change the name and specify any notes you have for the equipment, as per the [Config](#config) section.
+The static navbar on the left hand side enumerates all sites you have configured under your YADA instance. To add a new site, click the + icon to the right of the **Sites** title. This will allow you to enter a name for your new site.
+
+![Adding a site](images/site_name.png)
+
+Your new site will appear in the list of sites on the left. Clicking this site and navigating to the **Config** tab will allow you to change the name and specify any notes you have for the equipment, as per the [Config](#config) section.
 
 ## Equipment
 

@@ -6,7 +6,7 @@ By default there is an example Firestore implementation provided in `src/scripts
 1. Ensure that your firestore is setup to accept email and password authentication. 
 2. Replace the `firebaseConfig` object in `src/scripts/FireAdmin.ts` with your own authentication object. This object is the regular access object that firestore provides for web api access. Our application runs without a dedicated backend. This second configuration allows for two separate instances of a `fireAuth` object, which is used to register users. 
 3. Run the setup script located `TODO: complete` to initiate the necessary collections and documents. This will also register the owner of the site.
-4. We do not provide an emailing or sms service. To send emails and sms you must watch the collections `TODO: complete` and implement sending the emails and sms yourself. 
+4. We do not provide an emailing or sms service. To send emails and sms you must watch the collection `Notifications` and implement sending the emails and sms yourself. You will likewise need to check which users are subscribed to which equipment, based on their User documents. 
 
 ## Improvements to the Firestore implementation 
 1. If you so choose, the `FireAdmin.ts` file can be removed, and a document can be created to store emails of users registered to access the system. Then there can be a register account form that verifies the useremail from this document before submitting the registerUser call to firestore. 

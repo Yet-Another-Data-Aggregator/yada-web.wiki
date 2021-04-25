@@ -1,1 +1,1 @@
-info on deployment
+This application was made to run back endless. This makes deployment simple with Netlify. If you choose to implement a backend and or change your datastore provider your deployment process will vary.

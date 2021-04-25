@@ -126,13 +126,17 @@ On the **Channel Templates** page, you can create new channel template by clicki
 
 ## Adding a channel
 
-Channels represent the scripts that the loggers run. You can add channels to your template by clicking the + icon in the upper right hand corner. Doing so allows you to upload a new script or reuse an existing one from the database. The name of the channel *must* match the name of the python module that the script file contains.
+Channels represent the scripts that the loggers run. You can add channels to your template by clicking the + icon in the upper right hand corner. Doing so allows you to upload a new script or reuse an existing one from the database. The name of the channel *must* match the name of the python module that the script file contains. A channel can be deleting by clicking on the delete icon that appears when you hover over a channel entry in the table. This **cannot** be undone.
 
 ![Adding a channel](images/template_upload.png)
 
-Once a script has been added, you can define the values the script returns. Each channel can return more than one value if desired, so YADA needs to know the name of each value and the data type it returns as defined in the script file. Primitive data types such as numbers, booleans, strings, etc. are supported as well as dates.
+Once a script has been added, you can define the values the script returns. Each channel can return more than one value if desired, so YADA needs to know the name of each value and the data type it returns as defined in the script file. Primitive data types such as numbers, booleans, strings, etc. are supported as well as dates. Types can be deleted by clicking on the delete icon that appears when you hover over its entry in the table. This **cannot** be undone.
 
 ![Adding a value](images/template_upload_expanded.png)
+
+## Deleting a template
+
+Templates can be deleted by selecting the channel you wish to delete and clicking on the red *Delete Template* button in the upper right corner. This **cannot** be undone.
 
 # User Management
 

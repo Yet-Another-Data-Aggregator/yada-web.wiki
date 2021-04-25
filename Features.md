@@ -116,21 +116,21 @@ It also provides notification toggles for each piece of equipment configured und
 
 # Channel Templates
 
-One of the most powerful features of YADA is its ability to define custom channel templates. 
+One of the most powerful features of YADA is its ability to define custom channel templates. Templates allow you to push python scripts that generate data values on the fly, group them together, and reuse them between loggers. 
 
 ## Adding a template
 
-On the **Channel Templates** page, you can create new channel template by clicking the + icon in the static navbar on the left of the page. You can name the template in the provided text field.
+On the **Channel Templates** page, you can create new channel template by clicking the + icon in the static navbar on the left of the page. You can name the template in the provided text field. The name is for the user only and does not change functionality.
 
 ![Channel templates page](images/channel_templates.png)
 
 ## Adding a channel
 
-You can add channels to your template by clicking the + icon in the upper right hand corner. Doing so allows you to upload a new script or reuse an existing one from the database.
+Channels represent the scripts that the loggers run. You can add channels to your template by clicking the + icon in the upper right hand corner. Doing so allows you to upload a new script or reuse an existing one from the database. The name of the channel *must* match the name of the python module that the script file contains.
 
 ![Adding a channel](images/template_upload.png)
 
-Once a script has been added, you can define the values the script returns, as below.
+Once a script has been added, you can define the values the script returns. Each channel can return more than one value if desired, so YADA needs to know the name of each value and the data type it returns as defined in the script file. Primitive data types such as numbers, booleans, strings, etc. are supported as well as dates.
 
 ![Adding a value](images/template_upload_expanded.png)
 

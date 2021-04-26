@@ -1,6 +1,6 @@
 # Introduction
 
-This page details how to use the YADA web application, assuming you've already completed the steps described in [Deploying](Deploying.md).
+This page details how to use the YADA web application, assuming you've already completed the steps described in [[Deploying|Deploying]] and [[Forking and Implementing|Forking and Implementing]].
 
 # Table of Contents
 
